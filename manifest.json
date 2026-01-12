@@ -1,0 +1,16 @@
+{
+  "name": "My First Viz",
+  "organization": "My Name",
+  "description": "Learning to build viz",
+  "components": [
+    {
+      "id": "my_viz",
+      "name": "Simple Text Viz",
+      "resource": {
+        "js": "https://yafetfebriyan.github.io/clvizlooker/index.js",
+        "config": "https://yafetfebriyan.github.io/clvizlooker/index.json"
+      }
+    }
+  ],
+  "devMode": true
+}

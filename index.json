@@ -1,0 +1,16 @@
+{
+  "data": [
+    {
+      "id": "concepts",
+      "label": "My Data",
+      "elements": [
+        {
+          "id": "main_column",
+          "label": "Dimension",
+          "type": "DIMENSION",
+          "options": { "min": 1, "max": 1 }
+        }
+      ]
+    }
+  ]
+}
